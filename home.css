@@ -1,0 +1,167 @@
+/* Style général de la page */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+    text-align: center;
+}
+
+/* Titre */
+h1 {
+    margin-top: 30px;
+    color: #333;
+    font-size: 2rem;
+}
+
+/* Zone d’écriture */
+textarea {
+    width: 70%;
+    max-width: 500px;
+    height: 120px;
+    padding: 15px;
+    font-size: 1rem;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+    outline: none;
+    resize: none;
+    transition: 0.3s;
+    background: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+textarea:focus {
+    border-color: #3897f0;
+}
+
+/* Bouton Publier */
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #3897f0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2c80d3;
+    transform: scale(1.05);
+}
+
+/* Zone des posts */
+#posts {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Style d’un post */
+.post {
+    background: white;
+    width: 70%;
+    max-width: 500px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+/* Barre de compte */
+.account-bar {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+}
+
+.pfp {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #6a5acd;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-right: 10px;
+    text-transform: uppercase;
+}
+
+
+.username {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.arrow {
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Menu déroulant */
+.menu {
+    display: none;
+    position: absolute;
+    top: 55px;
+    right: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.menu a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #333;
+}
+
+.menu a:hover {
+    background: #f0f0f0;
+}
+
+
+.post {
+    background: white;
+    width: 70%;
+    max-width: 500px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+}
+
+/* Avatar dans les posts */
+.post .avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #6a5acd;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}

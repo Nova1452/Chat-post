@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    <title>Home</title>
+</head>
+<body>
+
+    <!-- 🔵 BARRE DE COMPTE EN HAUT -->
+    <div class="account-bar">  
+        <div class="pfp" id="avatar"></div>
+<span class="username" id="username"></span>
+
+
+        <div class="menu">
+            <a href="#">Profil</a>
+            <a href="#">Paramètres</a>
+            <a href="#">Déconnexion</a>
+        </div>
+    </div>
+
+    <!-- 🔵 Ton contenu principal -->
+    <h1><center>Poste Ton histoire :</center></h1>
+    <br>
+    <input type="text" id="message">
+
+    <button id="btn">Publier</button>
+
+    <div id="posts"></div>
+
+    <script src="home.js"></script>
+
+    <!-- JS pour le menu du compte -->
+    <script>
+        const arrow = document.querySelector(".arrow");
+        const menu  = document.querySelector(".menu");
+
+        arrow.addEventListener("click", () => {
+            menu.style.display = menu.style.display === "block" ? "none" : "block";
+        });
+    </script>
+
+</body>
+</html>

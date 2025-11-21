@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gounelle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1><center><b>Sign up </b></center></h1>
+
+<div class="form-container">
+    <label>Nom :
+        <input id="nom" type="text" placeholder="Un nouveau Nom !">
+    </label>
+
+    <label>Mot de Passe :
+        <input type="password" placeholder="Un nouveau Mot de Passe!">
+    </label>
+
+    <label>Email :
+        <input type="email" placeholder="Votre Mail!">
+    </label>
+
+    <button id="loginBtn">Continue</button>
+</div>
+
+<script>
+    document.getElementById("loginBtn").addEventListener("click", () => {
+        const nom = document.getElementById("nom").value;
+
+        if (nom.trim() === "") return;
+
+        localStorage.setItem("username", nom);
+
+        window.location.href = "home.html";
+    });
+</script>
+
+</body>
+</html>
